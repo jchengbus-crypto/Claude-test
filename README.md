@@ -25,6 +25,28 @@ git clone https://github.com/Ceeon/videocut-skills.git ~/.claude/skills/videocut
 - Python 3.8+
 - 火山引擎 API Key
 
+## 环境变量配置
+
+在使用前，需设置火山引擎访问凭证。
+
+**Windows (PowerShell)**
+
+```powershell
+[System.Environment]::SetEnvironmentVariable("VOLC_ACCESSKEY", "your_access_key", "User")
+[System.Environment]::SetEnvironmentVariable("VOLC_SECRETKEY", "your_secret_key", "User")
+```
+
+**macOS / Linux**
+
+```bash
+export VOLC_ACCESSKEY="your_access_key"
+export VOLC_SECRETKEY="your_secret_key"
+```
+
+永久生效请将上述命令添加到 `~/.bashrc` 或 `~/.zshrc`。
+
+> 访问凭证可在 [火山引擎控制台](https://console.volcengine.com/iam/keymanage/) 的「访问控制 → 密钥管理」中获取。
+
 ## 来源
 
 https://github.com/Ceeon/videocut-skills
